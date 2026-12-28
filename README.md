@@ -83,10 +83,9 @@ If a user enters a strong password that meets all the requirements, the code wil
 <br>
 
 # Conclusion
+This was a fun project that enhanced my understanding of Python strings, regular expressions, and secure password input handling. The password strength checker demonstrates how enforcing basic criteria can improve password security and encourage safer user account practices.
 
-This was a fun project and I learned more about using strings and adding encryption in Python. Organizations should advise employees to use strong passwords that contain a mix
-of letters, numbers and special characters to reduce the likelihood of a security breach.
-
+For stronger protection, organizations should require unique passwords and promote the use of long, complex passwords that combine uppercase and lowercase letters, numbers, and special characters. Implementing these measures, along with multi-factor authentication (MFA), can reduce the likelihood and impact of security breaches.
 
 
 
